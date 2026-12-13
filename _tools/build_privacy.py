@@ -23,25 +23,27 @@ ANDROID_BACKUP_EN = "Game data, including everything you type, is stored on your
 ANDROID_BACKUP_RU = "Данные игры, включая всё, что вы вводите, хранятся на устройстве и не передаются нам. Если включено резервное копирование Android, система может также сохранить их в вашей зашифрованной резервной копии в аккаунте Google, чтобы восстановить на новом устройстве."
 ANDROID_BACKUP_KEEP_EN = "In your Android backup, if it is turned on: in your Google Account, under Google’s rules."
 ANDROID_BACKUP_KEEP_RU = "В резервной копии Android, если она включена, — в вашем аккаунте Google, по правилам Google."
+BACKUP_EN = "Game data, including everything you type, is stored on your device and is not sent to us. If backup is turned on, the system may also keep it in your own encrypted backup so it can be restored on a new device: in your Google Account on Android, in iCloud on iPhone and iPad."
+BACKUP_RU = "Данные игры, включая всё, что вы вводите, хранятся на устройстве и не передаются нам. Если включено резервное копирование, система может также сохранить их в вашей зашифрованной резервной копии, чтобы восстановить на новом устройстве: в аккаунте Google на Android, в iCloud на iPhone и iPad."
+BACKUP_KEEP_EN = "In your backup, if it is turned on: in your Google Account or iCloud, under Google’s or Apple’s rules."
+BACKUP_KEEP_RU = "В резервной копии, если она включена, — в вашем аккаунте Google или iCloud, по правилам Google или Apple."
 
 APPS = [
     {
         "slug": "hatgame", "icon": "hat-icon.webp", "name_en": "Hat Game", "name_ru": "Шляпа",
-        "intro_en": "Hat Game (“the app”) is developed by BerryLab.",
-        "intro_ru": "Игру «Шляпа» (далее — приложение) разрабатывает BerryLab.",
-        "local_en": ANDROID_BACKUP_EN, "local_ru": ANDROID_BACKUP_RU,
-        "backup_keep_en": ANDROID_BACKUP_KEEP_EN, "backup_keep_ru": ANDROID_BACKUP_KEEP_RU,
-        "remote_config": True, "consent": True, "ios": False,
+        "intro_en": "Hat Game for Android and iOS (“the app”) is developed by BerryLab.",
+        "intro_ru": "Игру «Шляпа» для Android и iOS (далее — приложение) разрабатывает BerryLab.",
+        "local_en": BACKUP_EN, "local_ru": BACKUP_RU,
+        "backup_keep_en": BACKUP_KEEP_EN, "backup_keep_ru": BACKUP_KEEP_RU,
+        "remote_config": True, "consent": True, "ios": True,
         "ad_partners": [ADMOB, MINTEGRAL, APPLOVIN],
     },
     {
         "slug": "alias", "icon": "alias-icon.webp", "name_en": "Alias", "name_ru": "Alias",
         "intro_en": "Alias for Android and iOS (“the app”) is developed by BerryLab.",
         "intro_ru": "Игру Alias для Android и iOS (далее — приложение) разрабатывает BerryLab.",
-        "local_en": "Game data, including everything you type, is stored on your device and is not sent to us. If backup is turned on, the system may also keep it in your own encrypted backup so it can be restored on a new device: in your Google Account on Android, in iCloud on iPhone and iPad.",
-        "local_ru": "Данные игры, включая всё, что вы вводите, хранятся на устройстве и не передаются нам. Если включено резервное копирование, система может также сохранить их в вашей зашифрованной резервной копии, чтобы восстановить на новом устройстве: в аккаунте Google на Android, в iCloud на iPhone и iPad.",
-        "backup_keep_en": "In your backup, if it is turned on: in your Google Account or iCloud, under Google’s or Apple’s rules.",
-        "backup_keep_ru": "В резервной копии, если она включена, — в вашем аккаунте Google или iCloud, по правилам Google или Apple.",
+        "local_en": BACKUP_EN, "local_ru": BACKUP_RU,
+        "backup_keep_en": BACKUP_KEEP_EN, "backup_keep_ru": BACKUP_KEEP_RU,
         "remote_config": True, "consent": True, "ios": True,
         "ad_partners": [ADMOB, MINTEGRAL, APPLOVIN],
     },
