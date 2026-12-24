@@ -16,6 +16,14 @@ MINTEGRAL = {"en": "Mintegral", "ru": "Mintegral",
              "link": ("Mintegral", "Mintegral", "https://www.mintegral.com/en/privacy", "https://www.mintegral.com/en/privacy")}
 APPLOVIN = {"en": "AppLovin", "ru": "AppLovin",
             "link": ("AppLovin", "AppLovin", "https://legal.applovin.com/privacy/", "https://legal.applovin.com/privacy/")}
+ADMOB_EXCHANGES = [
+    {"en": name, "ru": name, "link": (name, name, url, url)}
+    for name, url in [
+        ("PubMatic", "https://pubmatic.com/legal/privacy/"),
+        ("OpenX", "https://www.openx.com/privacy-center/openx-ad-exchange-privacy-policy/"),
+        ("Equativ", "https://equativ.com/privacy-policy/"),
+    ]
+]
 
 LOCAL_ONLY_EN = "Game data, including everything you type, is stored only on your device and is not sent to us or anyone else."
 LOCAL_ONLY_RU = "Данные игры, включая всё, что вы вводите, хранятся только на устройстве и не передаются ни нам, ни кому-либо ещё."
@@ -45,7 +53,7 @@ APPS = [
         "local_en": BACKUP_EN, "local_ru": BACKUP_RU,
         "backup_keep_en": BACKUP_KEEP_EN, "backup_keep_ru": BACKUP_KEEP_RU,
         "remote_config": True, "consent": True, "ios": True,
-        "ad_partners": [ADMOB, MINTEGRAL, APPLOVIN],
+        "ad_partners": [ADMOB, *ADMOB_EXCHANGES, MINTEGRAL, APPLOVIN],
     },
     {
         "slug": "quizbattle", "icon": "quizbattle-icon.webp", "name_en": "Quiz Battle", "name_ru": "Quiz Battle",
